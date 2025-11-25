@@ -1,0 +1,63 @@
+# -------------------------
+# Ignore binaries / executables
+# -------------------------
+a.out
+*.out
+*/a.out
+*/a.exe
+
+# Ignore all executables without extension
+# (folders have slash so they are not ignored)
+*
+!*/
+!*.*
+
+
+# -------------------------
+# Allow source code
+# -------------------------
+!*.c
+!*.h
+!*.cpp
+!*.hpp
+!*.cc
+!*.C
+!*.sh
+!*.py
+!*.rb
+!*.html
+!*.md
+
+# -------------------------
+# Ignore object & build files
+# -------------------------
+*.o
+*.so
+*.a
+*.gch
+*.swp
+*.tmp
+*.bak
+*~
+
+# -------------------------
+# Ignore folders created from builds
+# -------------------------
+build/
+dist/
+Debug/
+Release/
+out/
+bin/
+obj/
+
+# -------------------------
+# Ignore unwanted language leftovers
+# -------------------------
+__pycache__/
+*.pyc
+
+# Ruby
+*.gem
+
+
